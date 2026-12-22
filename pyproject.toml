@@ -7,7 +7,7 @@ dependencies = [
     # the versions the model was scored and timed with
     "torch==2.15.0",
     "gliner2[local]==2.1.0",
-    "transformers==5.22.1",
+    "transformers==5.25.0",
     "sentencepiece",
     "numpy>=2",
 ]
